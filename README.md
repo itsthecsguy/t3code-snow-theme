@@ -2,6 +2,8 @@
 
 A deep obsidian winter night theme for [T3 Code](https://github.com/pingdotgg/t3code) (web & desktop), with falling snow, crystalline frosted composer glass, accumulating snowbanks, and an animated snowplow that clears the drift and sends snow tumbling off the edge.
 
+![Snow theme preview](./assets/preview.gif)
+
 ## Install
 
 ### Option 1: One-line CLI install (recommended)
